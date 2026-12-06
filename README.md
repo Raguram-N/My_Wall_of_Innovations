@@ -8,7 +8,7 @@
 
  <p align="center">
 
-A curated showcase of my product innovations, UX enhancements, and creative solutions designed to solve real-world problems. With years of experience and understanding of sociology and psychology, this repository highlights prototypes, case studies, and hands-on projects that demonstrate my approach to user-centered design, product thinking, problem-solving and knowledge sharing. 
+A curated portfolio of product innovations, functional web prototypes, UX enhancements, and technology-driven solutions designed to solve real-world problems. This repository showcases my approach to AI-assisted web development, interactive prototyping, user-centered design, and technical problem-solving. Through hands-on projects and case studies, I demonstrate how product ideas, business requirements, and customer needs can be translated into functional web prototypes by combining product thinking, design, and technology. 
 
 ---
 <div align="center">
